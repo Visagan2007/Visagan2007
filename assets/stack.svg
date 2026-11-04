@@ -1,6 +1,35 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-labelledby="title desc">
   <title id="title">The toolkit</title>
   <desc id="desc">Languages: HTML, CSS, JavaScript, Dart, C. Frameworks and runtime: Flutter, Node.js. Tools: Git, GitHub, VS Code, Android Studio. Domains: web, mobile and cryptography.</desc>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .sticker, .orbit, .star { transform-box: fill-box; transform-origin: center; }
+      .sticker { animation: sticker-float 4.4s ease-in-out infinite; }
+      .sticker-css { animation-duration: 4.8s; animation-delay: -1.1s; }
+      .sticker-js { animation-duration: 4.1s; animation-delay: -2.3s; }
+      .sticker-dart { animation-duration: 4.6s; animation-delay: -3.2s; }
+      .sticker-c { animation-duration: 3.9s; animation-delay: -1.8s; }
+      .orbit { animation: orbit-rock 22s ease-in-out infinite; }
+      .star { animation: star-rock 22s ease-in-out infinite; }
+      .paint-dots { animation: paint-pulse 4.7s ease-in-out infinite; }
+      @keyframes sticker-float {
+        0%, 100% { transform: translateY(0) rotate(-.35deg); }
+        50% { transform: translateY(-3px) rotate(.35deg); }
+      }
+      @keyframes orbit-rock {
+        0%, 100% { transform: rotate(0); }
+        50% { transform: rotate(1.2deg); }
+      }
+      @keyframes star-rock {
+        0%, 100% { transform: rotate(-3deg); }
+        50% { transform: rotate(3deg); }
+      }
+      @keyframes paint-pulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: .5; }
+      }
+    }
+  </style>
   <defs>
     <pattern id="speckle" width="63" height="57" patternUnits="userSpaceOnUse">
       <circle cx="4" cy="8" r="1.4" fill="#F4F1E8" opacity=".13"/>
@@ -11,34 +40,34 @@
   <path d="M0 0H1200V390H0Z" fill="#101016"/>
   <path d="M0 0H1200V390H0Z" fill="url(#speckle)"/>
   <path d="M0 363 270 357 262 390H0Z" fill="#FF3E92"/>
-  <g fill="none" stroke="#74EDFF" stroke-width="2" opacity=".35">
+  <g class="orbit" fill="none" stroke="#74EDFF" stroke-width="2" opacity=".35">
     <ellipse cx="1151" cy="30" rx="66" ry="28" transform="rotate(-23 1151 30)"/>
     <ellipse cx="1151" cy="30" rx="21" ry="28" transform="rotate(-23 1151 30)"/>
   </g>
   <g transform="translate(0 -90)">
   <g font-family="Arial, Helvetica, sans-serif" font-weight="700" fill="#101016">
-    <g transform="rotate(-4 129 162)">
+    <g transform="rotate(-4 129 162)"><g class="sticker sticker-html">
       <path d="m28 120 189 2 8 82-194 2 5-15-8-34Z" fill="#D4FF38"/>
       <text x="48" y="181" font-size="57" letter-spacing="-2">HTML</text>
       <path d="m39 126 28-1m127 72 20-1" stroke="#101016" stroke-width="3" opacity=".5"/>
-    </g>
-    <g transform="rotate(3 311 170)">
+    </g></g>
+    <g transform="rotate(3 311 170)"><g class="sticker sticker-css">
       <path d="m239 126 150-6-3 86-144 5-4-17 3-27Z" fill="#F4F1E8"/>
       <text x="257" y="183" font-size="57" letter-spacing="-2">CSS</text>
-    </g>
-    <g transform="rotate(-2 570 164)">
+    </g></g>
+    <g transform="rotate(-2 570 164)"><g class="sticker sticker-js">
       <path d="m405 117 327 2-5 82-316 6-9-18 6-31Z" fill="#FF3E92"/>
       <text x="422" y="180" font-size="54" letter-spacing="-2">JavaScript</text>
       <path d="m425 197 282-5" stroke="#101016" stroke-width="3"/>
-    </g>
-    <g transform="rotate(4 850 165)">
+    </g></g>
+    <g transform="rotate(4 850 165)"><g class="sticker sticker-dart">
       <path d="m757 123 193-1-5 85-186-2 7-13Z" fill="#74EDFF"/>
       <text x="780" y="182" font-size="58" letter-spacing="-2">Dart</text>
-    </g>
-    <g transform="rotate(-7 1058 164)">
+    </g></g>
+    <g transform="rotate(-7 1058 164)"><g class="sticker sticker-c">
       <path d="m1001 116 110 5 8 79-118 8-7-46Z" fill="#D4FF38"/>
       <text x="1029" y="184" font-size="69">C</text>
-    </g>
+    </g></g>
   </g>
   <g fill="none" stroke="#FF3E92" stroke-width="5" stroke-linecap="round">
     <path d="m1136 123 14-10m-7 28 20-3m-24 23 16 8"/>
@@ -58,8 +87,8 @@
     <text x="303" y="449">WEB / MOBILE / CRYPTOGRAPHY</text>
   </g>
   <g fill="#D4FF38">
-    <path d="m58 420 12-27 10 26 28-10-13 26 26 11-31 4 2 27-19-22-20 14 5-27-24-3Z"/>
-    <circle cx="134" cy="418" r="3"/><circle cx="155" cy="440" r="2"/><circle cx="129" cy="463" r="2"/>
+    <path class="star" d="m58 420 12-27 10 26 28-10-13 26 26 11-31 4 2 27-19-22-20 14 5-27-24-3Z"/>
+    <g class="paint-dots"><circle cx="134" cy="418" r="3"/><circle cx="155" cy="440" r="2"/><circle cx="129" cy="463" r="2"/></g>
   </g>
   </g>
 </svg>

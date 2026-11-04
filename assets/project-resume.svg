@@ -1,15 +1,27 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-labelledby="title desc">
   <title id="title">Resume Skill Analyser</title>
   <desc id="desc">Resumes meet job descriptions. Compares resume skills and experience with a job description to reveal strengths and gaps. Cyan cut-paper poster with pink handwritten marks.</desc>
+  <style>
+    .project-resume-underline{transform-origin:50px 167px}
+    .project-resume-paper{transform-origin:1079px 120px}
+    @media(prefers-reduced-motion:no-preference){
+      .project-resume-arrow{animation:project-resume-nudge 4.3s ease-in-out -.9s infinite}
+      .project-resume-underline{animation:project-resume-mark 5.1s ease-in-out -2s infinite}
+      .project-resume-paper{animation:project-resume-float 7.4s ease-in-out -1.6s infinite}
+    }
+    @keyframes project-resume-nudge{0%,70%,100%{transform:translate(0,0)}38%{transform:translate(6px,-6px)}}
+    @keyframes project-resume-mark{0%,100%{transform:scaleX(1)}48%{transform:scaleX(1.045)}}
+    @keyframes project-resume-float{0%,100%{transform:translateY(0) rotate(0deg)}50%{transform:translateY(-4px) rotate(-2deg)}}
+  </style>
   <rect width="1200" height="250" fill="#74EDFF"/>
   <text x="-4" y="254" font-family="Impact,'Arial Black',sans-serif" font-size="267" font-weight="900" fill="#101016" opacity=".07" textLength="1214" lengthAdjust="spacingAndGlyphs">MATCH</text>
   <path d="M0 24 810 6 793 24 892 16 863 44 930 30 907 61 0 75Z" fill="#101016"/>
   <path d="M967 0H1200V250H1008L1000 213 963 194 987 159 946 129 977 96 956 63 981 33Z" fill="#101016"/>
   <text x="49" y="151" font-family="Impact,'Arial Black',sans-serif" font-size="94" font-weight="900" letter-spacing="-2" fill="#101016" textLength="860" lengthAdjust="spacingAndGlyphs">RESUME ANALYSER</text>
   <text x="54" y="194" font-family="Arial,sans-serif" font-size="29" font-weight="700" fill="#101016">Resumes meet job descriptions</text>
-  <path d="m50 167 290-5m-262 9 131-1" stroke="#FF3E92" stroke-width="5" stroke-linecap="round"/>
-  <g fill="none" stroke="#F4F1E8" stroke-width="2" opacity=".3"><path d="M1023 31h112v179h-112zM1036 46h54m-54 14h80m-80 14h62m-62 106h80m-80 14h54"/></g>
-  <g fill="none" stroke="#FF3E92" stroke-linecap="round" stroke-linejoin="round"><path d="m1037 159 80-76-57 1m57-1-6 59" stroke-width="10"/><path d="m1032 153 74-75 14 3-5 52" stroke-width="3"/></g>
+  <path class="project-resume-underline" d="m50 167 290-5m-262 9 131-1" stroke="#FF3E92" stroke-width="5" stroke-linecap="round"/>
+  <g class="project-resume-paper" fill="none" stroke="#F4F1E8" stroke-width="2" opacity=".3"><path d="M1023 31h112v179h-112zM1036 46h54m-54 14h80m-80 14h62m-62 106h80m-80 14h54"/></g>
+  <g class="project-resume-arrow" fill="none" stroke="#FF3E92" stroke-linecap="round" stroke-linejoin="round"><path d="m1037 159 80-76-57 1m57-1-6 59" stroke-width="10"/><path d="m1032 153 74-75 14 3-5 52" stroke-width="3"/></g>
   <g fill="#101016"><circle cx="924" cy="198" r="4"/><circle cx="938" cy="214" r="2"/><circle cx="909" cy="221" r="2"/><circle cx="936" cy="185" r="1.5"/></g>
   <path d="M1 247H1199" stroke="#101016" stroke-width="2"/>
 </svg>

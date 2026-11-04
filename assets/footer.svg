@@ -1,6 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
   <title id="title">Stay curious. Keep building.</title>
   <desc id="desc">A lime, pink and cyan graffiti poster signed Visagan2007. Web, mobile and low-level systems.</desc>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .tag-motion { transform-origin: 1030px 37px; animation: tag-rock 5.8s ease-in-out infinite; }
+      .arrow-motion { animation: arrow-drift 4.7s ease-in-out infinite; }
+      .spray-dark { animation: spray-pulse 4.2s ease-in-out infinite; }
+      .spray-light { animation: spray-pulse 5.2s ease-in-out -1.6s infinite; }
+      @keyframes tag-rock {
+        0%, 100% { transform: translateY(1px) rotate(0deg); }
+        50% { transform: translateY(2px) rotate(.3deg); }
+      }
+      @keyframes arrow-drift {
+        0%, 100% { transform: translate(-1px, 0); }
+        50% { transform: translate(1px, 1px); }
+      }
+      @keyframes spray-pulse {
+        0%, 100% { opacity: .55; }
+        50% { opacity: 1; }
+      }
+    }
+  </style>
   <defs>
     <pattern id="grain" width="47" height="43" patternUnits="userSpaceOnUse">
       <circle cx="6" cy="8" r="1.1" fill="#101016" opacity=".16"/>
@@ -17,24 +37,24 @@
     <text x="31" y="113" font-size="120" textLength="856" lengthAdjust="spacingAndGlyphs" fill="#101016">STAY CURIOUS.</text>
     <text x="45" y="223" font-size="120" textLength="921" lengthAdjust="spacingAndGlyphs" fill="#F4F1E8">KEEP BUILDING.</text>
   </g>
-  <g transform="rotate(-8 1030 37)">
+  <g class="tag-motion"><g transform="rotate(-8 1030 37)">
     <path d="m921 16 233-4-1 42-236 3Z" fill="#74EDFF"/>
     <text x="931" y="43" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#101016">@Visagan2007</text>
-  </g>
-  <g fill="none" stroke="#101016" stroke-linecap="round" stroke-linejoin="round">
+  </g></g>
+  <g class="arrow-motion" fill="none" stroke="#101016" stroke-linecap="round" stroke-linejoin="round">
     <path d="M948 91q105-53 159 2t-20 103" stroke-width="9"/>
     <path d="m1080 166 5 34 32-15" stroke-width="9"/>
     <path d="m966 75-7-18m29 9 3-19m-44 47-18-2" stroke-width="4"/>
   </g>
   <path d="m52 250 205-4 18 5-225 5" fill="#FF3E92"/>
   <text x="301" y="266" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#101016">WEB / MOBILE / LOW-LEVEL SYSTEMS</text>
-  <g fill="#101016">
+  <g class="spray-dark" fill="#101016">
     <circle cx="1161" cy="164" r="3"/><circle cx="1143" cy="180" r="1.7"/>
     <circle cx="1169" cy="193" r="2.1"/><circle cx="1130" cy="206" r="1.4"/>
     <circle cx="1141" cy="222" r="2.7"/><circle cx="1107" cy="234" r="1.6"/>
     <circle cx="1175" cy="221" r="1.2"/><circle cx="1117" cy="216" r="1.1"/>
   </g>
-  <g fill="#F4F1E8">
+  <g class="spray-light" fill="#F4F1E8">
     <circle cx="1148" cy="247" r="3"/><circle cx="1168" cy="226" r="2"/>
     <circle cx="1175" cy="255" r="1.2"/>
   </g>

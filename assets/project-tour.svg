@@ -1,15 +1,27 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-labelledby="title desc">
   <title id="title">Tour Website</title>
   <desc id="desc">A tour website project. Warm white paper, dark oversized lettering, a cyan route diagram, and a pink hand-drawn arrow.</desc>
+  <style>
+    .project-tour-underline{transform-origin:51px 166px}
+    .project-tour-globe{transform-origin:1071px 128px}
+    @media(prefers-reduced-motion:no-preference){
+      .project-tour-arrow{animation:project-tour-nudge 4s ease-in-out -2.1s infinite}
+      .project-tour-underline{animation:project-tour-mark 5.7s ease-in-out -1.7s infinite}
+      .project-tour-globe{animation:project-tour-orbit 8.2s ease-in-out -3s infinite}
+    }
+    @keyframes project-tour-nudge{0%,72%,100%{transform:translate(0,0)}38%{transform:translate(7px,-6px)}}
+    @keyframes project-tour-mark{0%,100%{transform:scaleX(1)}46%{transform:scaleX(1.02)}}
+    @keyframes project-tour-orbit{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}
+  </style>
   <rect width="1200" height="250" fill="#F4F1E8"/>
   <text x="-21" y="262" font-family="Impact,'Arial Black',sans-serif" font-size="290" font-weight="900" fill="#101016" opacity=".045" textLength="1240" lengthAdjust="spacingAndGlyphs">EXPLORE</text>
   <path d="M923 0H1200V250H965L974 221 951 198 968 173 945 150 959 128 933 98 948 68 921 36Z" fill="#101016"/>
   <path d="m53 33 558 3m-548 4 526-1" stroke="#101016" stroke-width="3"/>
   <text x="49" y="145" font-family="Impact,'Arial Black',sans-serif" font-size="108" font-weight="900" letter-spacing="-3" fill="#101016" textLength="820" lengthAdjust="spacingAndGlyphs">TOUR WEBSITE</text>
-  <path d="M51 162 888 152 881 174 57 181Z" fill="#74EDFF"/>
+  <path class="project-tour-underline" d="M51 162 888 152 881 174 57 181Z" fill="#74EDFF"/>
   <text x="54" y="194" font-family="Arial,sans-serif" font-size="29" font-weight="700" fill="#101016">Web project</text>
-  <g fill="none" stroke="#74EDFF" stroke-width="2" opacity=".7"><ellipse cx="1071" cy="128" rx="81" ry="69"/><ellipse cx="1071" cy="128" rx="36" ry="69"/><path d="M990 128h162m-147-37h132m-132 74h132"/></g>
-  <g fill="none" stroke="#FF3E92" stroke-linecap="round" stroke-linejoin="round"><path d="m1029 169 92-86-62 6m62-6-5 61" stroke-width="10"/><path d="m1023 165 89-88 13 7-11 48" stroke-width="3"/></g>
+  <g class="project-tour-globe" fill="none" stroke="#74EDFF" stroke-width="2" opacity=".7"><ellipse cx="1071" cy="128" rx="81" ry="69"/><ellipse cx="1071" cy="128" rx="36" ry="69"/><path d="M990 128h162m-147-37h132m-132 74h132"/></g>
+  <g class="project-tour-arrow" fill="none" stroke="#FF3E92" stroke-linecap="round" stroke-linejoin="round"><path d="m1029 169 92-86-62 6m62-6-5 61" stroke-width="10"/><path d="m1023 165 89-88 13 7-11 48" stroke-width="3"/></g>
   <g fill="#101016"><circle cx="797" cy="203" r="4"/><circle cx="826" cy="218" r="2.5"/><circle cx="847" cy="197" r="1.5"/><circle cx="812" cy="225" r="1"/></g>
   <path d="m863 48 21 5-13 11 19 3m-38 2 10 8" fill="none" stroke="#FF3E92" stroke-width="3" stroke-linecap="round"/>
   <path d="M1 247H1199" stroke="#101016" stroke-width="2"/>

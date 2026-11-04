@@ -1,16 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-labelledby="title desc">
   <title id="title">Sabari's Nest App</title>
   <desc id="desc">Mobile app for Sabari's Nest. Pink stencil-inspired title and a loose phone outline on a dark graffiti poster.</desc>
+  <style>
+    .project-sabari-underline{transform-origin:52px 159px}
+    .project-sabari-phone{transform-origin:1063px 144px}
+    @media(prefers-reduced-motion:no-preference){
+      .project-sabari-arrow{animation:project-sabari-nudge 4.7s ease-in-out -1.8s infinite}
+      .project-sabari-underline{animation:project-sabari-mark 6s ease-in-out -.4s infinite}
+      .project-sabari-phone{animation:project-sabari-float 6.8s ease-in-out -2.3s infinite}
+    }
+    @keyframes project-sabari-nudge{0%,68%,100%{transform:translate(0,0)}34%{transform:translate(8px,-7px)}}
+    @keyframes project-sabari-mark{0%,100%{transform:scaleX(1)}52%{transform:scaleX(1.02)}}
+    @keyframes project-sabari-float{0%,100%{transform:translateY(0) rotate(0deg)}50%{transform:translateY(-5px) rotate(2deg)}}
+  </style>
   <defs><pattern id="spray" width="19" height="17" patternUnits="userSpaceOnUse"><circle cx="4" cy="3" r="1" fill="#FF3E92"/><circle cx="13" cy="12" r="1.5" fill="#FF3E92"/></pattern></defs>
   <rect width="1200" height="250" fill="#101016"/>
   <path d="M0 9 1184 0 1200 52 7 64 20 48 0 40Z" fill="#FF3E92"/>
   <text x="14" y="260" font-family="Impact,'Arial Black',sans-serif" font-size="235" font-weight="900" fill="#FF3E92" opacity=".07" textLength="1178" lengthAdjust="spacingAndGlyphs">MOBILE</text>
   <rect x="801" y="69" width="213" height="166" fill="url(#spray)" opacity=".5"/>
   <text x="49" y="145" font-family="Impact,'Arial Black',sans-serif" font-size="108" font-weight="900" letter-spacing="-3" fill="#FF3E92" textLength="795" lengthAdjust="spacingAndGlyphs">SABARI'S NEST</text>
-  <path d="m52 159 570-5-33 10 252-12" fill="none" stroke="#D4FF38" stroke-width="4" stroke-linecap="round"/>
+  <path class="project-sabari-underline" d="m52 159 570-5-33 10 252-12" fill="none" stroke="#D4FF38" stroke-width="4" stroke-linecap="round"/>
   <text x="54" y="194" font-family="Arial,sans-serif" font-size="29" font-weight="700" fill="#F4F1E8">Mobile app</text>
-  <g transform="rotate(8 1063 144)" fill="none" stroke="#F4F1E8" stroke-width="2"><path d="M1008 68h110v153h-110zM1022 81h82v122h-82zM1047 212h32"/><circle cx="1063" cy="143" r="28" stroke="#74EDFF"/></g>
-  <g fill="none" stroke="#D4FF38" stroke-linecap="round" stroke-linejoin="round"><path d="m1017 170 92-80-57 5m57-5-5 57" stroke-width="9"/><path d="m1013 166 89-82 9 8-6 43" stroke-width="3"/></g>
+  <g class="project-sabari-phone"><g transform="rotate(8 1063 144)" fill="none" stroke="#F4F1E8" stroke-width="2"><path d="M1008 68h110v153h-110zM1022 81h82v122h-82zM1047 212h32"/><circle cx="1063" cy="143" r="28" stroke="#74EDFF"/></g></g>
+  <g class="project-sabari-arrow" fill="none" stroke="#D4FF38" stroke-linecap="round" stroke-linejoin="round"><path d="m1017 170 92-80-57 5m57-5-5 57" stroke-width="9"/><path d="m1013 166 89-82 9 8-6 43" stroke-width="3"/></g>
   <path d="m896 97 14 2-3 15 15-5m-3-22 10 3M939 191l-18 8 21 4" fill="none" stroke="#74EDFF" stroke-width="3" stroke-linecap="round"/>
   <path d="M1 247H1199" stroke="#FF3E92" stroke-width="2"/>
 </svg>

@@ -1,6 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-labelledby="title desc">
   <title id="title">File Encryption Decryption</title>
   <desc id="desc">XOR cipher in C. Encrypts and decrypts files with a single-character XOR key using the same routine in both directions. Lime cut-paper poster and dark graffiti lettering.</desc>
+  <style>
+    .project-encryption-underline{transform-origin:50px 165px}
+    .project-encryption-cipher{transform-origin:1068px 136px}
+    @media(prefers-reduced-motion:no-preference){
+      .project-encryption-arrow{animation:project-encryption-nudge 3.6s ease-in-out -.5s infinite}
+      .project-encryption-underline{animation:project-encryption-mark 5.3s ease-in-out -2.5s infinite}
+      .project-encryption-cipher{animation:project-encryption-oscillate 7.1s ease-in-out -1.1s infinite}
+    }
+    @keyframes project-encryption-nudge{0%,67%,100%{transform:translate(0,0)}36%{transform:translate(6px,-8px)}}
+    @keyframes project-encryption-mark{0%,100%{transform:scaleX(1)}50%{transform:scaleX(1.02)}}
+    @keyframes project-encryption-oscillate{0%,100%{transform:rotate(0deg);opacity:.5}50%{transform:rotate(-3deg);opacity:.75}}
+  </style>
   <defs><pattern id="dots" width="13" height="13" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.2" fill="#101016"/></pattern></defs>
   <rect width="1200" height="250" fill="#D4FF38"/>
   <text x="-6" y="271" font-family="Impact,'Arial Black',sans-serif" font-size="286" font-weight="900" fill="#101016" opacity=".07" textLength="1215" lengthAdjust="spacingAndGlyphs">0101</text>
@@ -8,10 +20,10 @@
   <rect x="929" y="56" width="236" height="173" fill="url(#dots)" opacity=".24"/>
   <path d="M973 75 1153 61 1168 221 987 233Z" fill="#101016"/>
   <text x="49" y="149" font-family="Impact,'Arial Black',sans-serif" font-size="101" font-weight="900" letter-spacing="-2" fill="#101016" textLength="862" lengthAdjust="spacingAndGlyphs">FILE ENCRYPTION</text>
-  <path d="m50 165 861-6m-826 12 418-2" stroke="#FF3E92" stroke-width="5" stroke-linecap="round"/>
+  <path class="project-encryption-underline" d="m50 165 861-6m-826 12 418-2" stroke="#FF3E92" stroke-width="5" stroke-linecap="round"/>
   <text x="54" y="194" font-family="Arial,sans-serif" font-size="29" font-weight="700" fill="#101016">XOR cipher in C</text>
-  <g fill="none" stroke="#74EDFF" stroke-width="2" opacity=".5"><path d="M1004 184h126M1007 194h98M1008 205h77"/><circle cx="1068" cy="136" r="48"/><path d="m1035 103 67 66m-66 1 66-67"/></g>
-  <g fill="none" stroke="#F4F1E8" stroke-linecap="round" stroke-linejoin="round"><path d="m1031 174 85-80-56 8m56-8-5 57" stroke-width="10"/><path d="m1027 167 80-78 12 8-10 41" stroke-width="3"/></g>
+  <g class="project-encryption-cipher" fill="none" stroke="#74EDFF" stroke-width="2" opacity=".5"><path d="M1004 184h126M1007 194h98M1008 205h77"/><circle cx="1068" cy="136" r="48"/><path d="m1035 103 67 66m-66 1 66-67"/></g>
+  <g class="project-encryption-arrow" fill="none" stroke="#F4F1E8" stroke-linecap="round" stroke-linejoin="round"><path d="m1031 174 85-80-56 8m56-8-5 57" stroke-width="10"/><path d="m1027 167 80-78 12 8-10 41" stroke-width="3"/></g>
   <path d="m928 195-8 15 18-3m-7 15 17-6" fill="none" stroke="#101016" stroke-width="3" stroke-linecap="round"/>
   <path d="M1 247H1199" stroke="#101016" stroke-width="2"/>
 </svg>
