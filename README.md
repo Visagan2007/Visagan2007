@@ -1,117 +1,99 @@
-<div align="center">
+<h1>
+  <img src="./assets/header.svg" width="100%" alt="Visagan G — web, mobile and low-level systems" />
+</h1>
 
-<img src="./assets/header.svg" width="100%" alt="Visagan G — web, mobile and low-level systems"/>
+<p align="center">
+  <a href="#selected-builds"><b>THE BUILDS</b></a> &nbsp; / &nbsp;
+  <a href="#the-toolkit"><b>THE TOOLKIT</b></a> &nbsp; / &nbsp;
+  <a href="#activity-pulse"><b>THE PULSE</b></a> &nbsp; / &nbsp;
+  <a href="#connect"><b>SAY HELLO ↗</b></a>
+</p>
 
-<img src="./assets/ticker.svg" width="100%" alt="Scrolling marquee of silly developer jokes"/>
+I'm **Visagan G** — [**@Visagan2007**](https://github.com/Visagan2007), he/him.<br />
+I build across **web, mobile and low-level systems**.<br />
+My projects cover hackathon tools, AI analysis, mobile apps and cryptography.
 
-<br/>
+<img src="./assets/ticker.svg" width="100%" alt="Hackathon tooling / AI analysis / Mobile apps / Cryptography" />
 
-I'm **Visagan G** (**@Visagan2007**, he/him). I build across web, mobile and low-level systems.
-My projects cover hackathon tooling, AI-powered analysis, mobile apps and cryptographic experiments.
-
-<img src="./assets/divider.svg" width="100%" alt=""/>
-
-</div>
-
-<img src="./assets/section-builds.svg" width="100%" alt="Selected builds"/>
-
-<div align="center">
-<table>
-<tr>
-<td>
+<a name="selected-builds"></a>
+<h2><img src="./assets/section-builds.svg" width="100%" alt="Selected builds" /></h2>
 
 <a href="https://github.com/Visagan2007/Coding-Club-Hack-Pack-Website">
-<img src="./assets/project-hackpack.svg" width="420" alt="Hack-Pack Website: hackathon resource hub for the Coding Club"/>
+  <img src="./assets/project-hackpack.svg" width="100%" alt="Hack-Pack Website — explore the repository" />
 </a>
 
-</td>
-<td>
+Hackathon resources for the Coding Club. [**Explore Hack-Pack ↗**](https://github.com/Visagan2007/Coding-Club-Hack-Pack-Website)
 
 <a href="https://github.com/Visagan2007/Resume-Skill-Analyser">
-<img src="./assets/project-resume.svg" width="420" alt="Resume Skill Analyser: checks resumes against job descriptions"/>
+  <img src="./assets/project-resume.svg" width="100%" alt="Resume Skill Analyser — explore the repository" />
 </a>
 
-</td>
-</tr>
-<tr>
-<td>
+AI-powered resume analysis against job descriptions. [**Explore Resume Skill Analyser ↗**](https://github.com/Visagan2007/Resume-Skill-Analyser)
 
 <a href="https://github.com/Visagan2007/Sabari-s-Nest-App">
-<img src="./assets/project-sabari.svg" width="420" alt="Sabari's Nest App: mobile app"/>
+  <img src="./assets/project-sabari.svg" width="100%" alt="Sabari's Nest App — explore the repository" />
 </a>
 
-</td>
-<td>
+A project on the mobile side of the stack. [**Explore Sabari's Nest ↗**](https://github.com/Visagan2007/Sabari-s-Nest-App)
 
 <a href="https://github.com/Visagan2007/Tour-Website">
-<img src="./assets/project-tour.svg" width="420" alt="Tour Website"/>
+  <img src="./assets/project-tour.svg" width="100%" alt="Tour Website — explore the repository" />
 </a>
 
-</td>
-</tr>
-</table>
+A tour website project. [**Explore Tour Website ↗**](https://github.com/Visagan2007/Tour-Website)
 
 <a href="https://github.com/Visagan2007/File-Encryption-Decryption">
-<img src="./assets/project-encryption.svg" width="100%" alt="File Encryption Decryption: XOR cipher in C"/>
+  <img src="./assets/project-encryption.svg" width="100%" alt="File Encryption Decryption — explore the repository" />
 </a>
 
-<img src="./assets/divider.svg" width="100%" alt=""/>
+An experiment with XOR file encryption in C. [**Explore File Encryption Decryption ↗**](https://github.com/Visagan2007/File-Encryption-Decryption)
 
-</div>
+<p align="right">
+  <a href="https://github.com/Visagan2007?tab=repositories"><b>ALL REPOSITORIES ↗</b></a>
+</p>
 
-<img src="./assets/section-stack.svg" width="100%" alt="Tech stack"/>
+<a name="the-toolkit"></a>
+<h2><img src="./assets/section-stack.svg" width="100%" alt="The toolkit" /></h2>
 
-<div align="center">
+<img src="./assets/stack.svg" width="100%" alt="Languages: HTML, CSS, JavaScript, Dart and C. Frameworks and runtime: Flutter and Node.js. Tools: Git, GitHub, VS Code and Android Studio. Domains: web, mobile and cryptography." />
 
-<img src="./assets/stack.svg" width="100%" alt="Languages: HTML, CSS, JavaScript, Dart, C. Frameworks: Flutter, Node.js. Tools: Git, GitHub, VS Code, Android Studio. Domains: web dev, mobile dev, cryptography."/>
+<details>
+<summary>The stack, in plain text</summary>
 
-<img src="./assets/divider.svg" width="100%" alt=""/>
+<table>
+  <thead><tr><th scope="col">Layer</th><th scope="col">What I work with</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Languages</th><td>HTML · CSS · JavaScript · Dart · C</td></tr>
+    <tr><th scope="row">Frameworks &amp; runtime</th><td>Flutter · Node.js</td></tr>
+    <tr><th scope="row">Tools</th><td>Git · GitHub · VS Code · Android Studio</td></tr>
+    <tr><th scope="row">Domains</th><td>Web development · Mobile apps · Cryptography</td></tr>
+  </tbody>
+</table>
 
-</div>
+</details>
 
-<img src="./assets/section-pulse.svg" width="100%" alt="Activity pulse"/>
+<a name="activity-pulse"></a>
+<h2><img src="./assets/section-pulse.svg" width="100%" alt="Activity pulse" /></h2>
 
-<div align="center">
+[**See my contributions ↗**](https://github.com/Visagan2007#overview) &nbsp; / &nbsp; [**Browse recent activity ↗**](https://github.com/Visagan2007?tab=overview)
 
-<img src="https://github-readme-stats.vercel.app/api?username=Visagan2007&show_icons=true&hide_border=false&border_color=000000&border_radius=0&bg_color=F3F4F6&title_color=000000&text_color=000000&icon_color=2F5BFF&ring_color=2F5BFF" width="49%" alt="Visagan's GitHub stats"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Visagan2007&layout=compact&langs_count=6&hide_border=false&border_color=000000&border_radius=0&bg_color=E5E7EB&title_color=000000&text_color=000000" width="40%" alt="Top languages"/>
+<a name="connect"></a>
+<h2><img src="./assets/section-connect.svg" width="100%" alt="Let's connect" /></h2>
 
-<br/><br/>
+**Have something to build?** [**Email me ↗**](mailto:vizg.2007@gmail.com) or [**find me on GitHub ↗**](https://github.com/Visagan2007).
 
-<img src="https://streak-stats.demolab.com/?user=Visagan2007&background=F3F4F6&border=000000&stroke=000000&ring=2F5BFF&fire=2F5BFF&currStreakNum=000000&currStreakLabel=000000&sideNums=000000&sideLabels=000000&dates=000000&border_radius=0" width="60%" alt="GitHub streak"/>
+<table width="100%">
+  <thead><tr><th scope="col">Connect</th><th scope="col">Find me here</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Email</th><td><a href="mailto:vizg.2007@gmail.com">vizg.2007@gmail.com</a></td></tr>
+    <tr><th scope="row">Community</th><td><a href="https://github.com/HackPackClub">HackPack Club</a> · <a href="https://github.com/hackpack-gitstarted">hackpack-gitstarted</a></td></tr>
+    <tr><th scope="row">Home base</th><td>India · UTC +05:30</td></tr>
+    <tr><th scope="row">Focus</th><td>Web development · Mobile apps · Open source</td></tr>
+  </tbody>
+</table>
 
+<img src="./assets/ticker-2.svg" width="100%" alt="Stay curious / Keep building / Leave your mark" />
 
-<img src="./assets/divider.svg" width="100%" alt=""/>
-
-</div>
-
-<img src="./assets/section-connect.svg" width="100%" alt="Connect"/>
-
-<div align="center">
-
-[![Email](https://img.shields.io/badge/Email-vizg.2007%40gmail.com-2F5BFF?style=for-the-badge&logo=gmail&logoColor=white&labelColor=000000)](mailto:vizg.2007@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-@Visagan2007-E5E7EB?style=for-the-badge&logo=github&logoColor=white&labelColor=000000)](https://github.com/Visagan2007)
-
-<br/>
-
-|  |  |
-|---|---|
-| **Organizations** | [HackPack Club](https://github.com/HackPackClub) and [hackpack-gitstarted](https://github.com/hackpack-gitstarted) |
-| **Timezone** | UTC +05:30 (India) |
-| **Focus** | Web development, mobile apps, open source |
-
-<br/>
-
-<img src="https://img.shields.io/github/followers/Visagan2007?style=for-the-badge&label=Followers&labelColor=000000&color=2F5BFF" alt="GitHub followers"/>
-
-<br/><br/>
-
-<img src="./assets/ticker-2.svg" width="100%" alt="Scrolling marquee: thanks for scrolling, stay curious, keep building"/>
-
-<img src="./assets/footer.svg" width="100%" alt="Stay curious. Keep building."/>
-
-<br/>
-
-[**All repositories**](https://github.com/Visagan2007?tab=repositories) &nbsp;/&nbsp; [**Find me on GitHub**](https://github.com/Visagan2007)
-
-</div>
+<a href="https://github.com/Visagan2007?tab=repositories">
+  <img src="./assets/footer.svg" width="100%" alt="Stay curious. Keep building. — browse all repositories" />
+</a>
