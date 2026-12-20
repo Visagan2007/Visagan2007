@@ -1,0 +1,29 @@
+{
+  "PrismLauncher-Rust": {
+    "title": "PrismLauncher Rust",
+    "summary": "A cross-platform Minecraft instance manager rebuilt in Rust.",
+    "icon": "cube"
+  },
+  "Sabari-s-Nest-App": {
+    "title": "Sabari’s Nest App",
+    "summary": "A Flutter app for managing hostel rooms, meals, rent and gate passes.",
+    "icon": "hostel",
+    "source": "https://github.com/Visagan2007/Sabari-s-Nest-App/blob/HEAD/README.md"
+  },
+  "Resume-Skill-Analyser": {
+    "title": "Resume Skill Analyser",
+    "summary": "Compares a résumé with a job description to find matching skills and gaps.",
+    "icon": "scan"
+  },
+  "Tour-Website": {
+    "title": "Thendral Tours",
+    "summary": "A React travel site for exploring trips across India and sending enquiries.",
+    "icon": "mountain",
+    "source": "https://github.com/Visagan2007/Tour-Website/blob/HEAD/README.md"
+  },
+  "File-Encryption-Decryption": {
+    "title": "File Encryption & Decryption",
+    "summary": "A C exercise that reads and writes files using a single-character XOR key.",
+    "icon": "lock"
+  }
+}

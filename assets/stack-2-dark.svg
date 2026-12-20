@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="376" height="54" viewBox="0 0 376 54">
+<title>HTML, CSS, C</title>
+<defs>
+<linearGradient id="shine" x2="0" y2="1"><stop offset="0" stop-color="#f7fbff" stop-opacity="0.12"/><stop offset="0.48" stop-color="#f7fbff" stop-opacity="0.055"/><stop offset="1" stop-color="#f7fbff" stop-opacity="0.09"/></linearGradient>
+<linearGradient id="rim" x2="1" y2="0.35"><stop offset="0" stop-color="#f7fbff" stop-opacity="0.65"/><stop offset="0.4" stop-color="#f7fbff" stop-opacity="0.15"/><stop offset="1" stop-color="#91ceff" stop-opacity="0.55"/></linearGradient>
+<linearGradient id="ice" x2="1" y2="0.35"><stop offset="0" stop-color="#91ceff" stop-opacity="1"/><stop offset="1" stop-color="#91ceff" stop-opacity="0.72"/></linearGradient>
+<filter id="blur" x="-150%" y="-150%" width="400%" height="400%"><feGaussianBlur stdDeviation="7.71"/></filter>
+<filter id="shadow" x="-20%" y="-30%" width="140%" height="160%"><feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#101822" flood-opacity=".14"/></filter>
+<linearGradient id="gleam" x2="1" y2="0"><stop offset="0" stop-color="#f7fbff" stop-opacity="0"/><stop offset="0.5" stop-color="#f7fbff" stop-opacity="0.29"/><stop offset="1" stop-color="#f7fbff" stop-opacity="0"/></linearGradient>
+</defs>
+<style>text{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif}
+@keyframes glide{0%{transform:none}25%,100%{transform:translateX(290px)}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<g transform="translate(0 0)"><clipPath id="frame0"><rect width="116" height="44" x="4" y="4" rx="21"/></clipPath>
+<rect width="116" height="44" x="4" y="4" rx="21" fill="#101822" filter="url(#shadow)"/>
+<g clip-path="url(#frame0)"><ellipse cx="116.6" cy="4" rx="31.0" ry="24.8" fill="#91ceff" opacity="0.19" filter="url(#blur)"/><path d="M-86 0h60l-24 60h-60Z" fill="url(#gleam)" style="animation:glide 8s ease-in-out -6.62s infinite"/>
+<rect width="116" height="44" x="4" y="4" rx="21" fill="url(#shine)"/>
+<rect width="116" height="44" x="4" y="4" rx="21" fill="none" stroke="#f7fbff" stroke-opacity=".18" stroke-width="2"/>
+</g>
+<rect width="116" height="44" x="4" y="4" rx="21" fill="none" stroke="url(#rim)"/><g transform="translate(34 15) scale(0.8750)" stroke="#f7fbff" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 2h18l-2 18-7 2-7-2ZM16 7H8l.5 5h7l-.5 4-3 1-3-1"/></g><text x="62" y="31" font-size="14" font-weight="600" fill="#f7fbff" >HTML</text></g><g transform="translate(126 0)"><clipPath id="frame1"><rect width="116" height="44" x="4" y="4" rx="21"/></clipPath>
+<rect width="116" height="44" x="4" y="4" rx="21" fill="#101822" filter="url(#shadow)"/>
+<g clip-path="url(#frame1)"><ellipse cx="116.6" cy="4" rx="31.0" ry="24.8" fill="#91ceff" opacity="0.19" filter="url(#blur)"/><path d="M-86 0h60l-24 60h-60Z" fill="url(#gleam)" style="animation:glide 8s ease-in-out -6.16s infinite"/>
+<rect width="116" height="44" x="4" y="4" rx="21" fill="url(#shine)"/>
+<rect width="116" height="44" x="4" y="4" rx="21" fill="none" stroke="#f7fbff" stroke-opacity=".18" stroke-width="2"/>
+</g>
+<rect width="116" height="44" x="4" y="4" rx="21" fill="none" stroke="url(#rim)"/><g transform="translate(38 15) scale(0.8750)" stroke="#f7fbff" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 2h18l-2 18-7 2-7-2ZM8 7h8l-1 9-3 1-3-1m1-5h5"/></g><text x="66" y="31" font-size="14" font-weight="600" fill="#f7fbff" >CSS</text></g><g transform="translate(252 0)"><clipPath id="frame2"><rect width="116" height="44" x="4" y="4" rx="21"/></clipPath>
+<rect width="116" height="44" x="4" y="4" rx="21" fill="#101822" filter="url(#shadow)"/>
+<g clip-path="url(#frame2)"><ellipse cx="116.6" cy="4" rx="31.0" ry="24.8" fill="#91ceff" opacity="0.19" filter="url(#blur)"/><path d="M-86 0h60l-24 60h-60Z" fill="url(#gleam)" style="animation:glide 8s ease-in-out -5.70s infinite"/>
+<rect width="116" height="44" x="4" y="4" rx="21" fill="url(#shine)"/>
+<rect width="116" height="44" x="4" y="4" rx="21" fill="none" stroke="#f7fbff" stroke-opacity=".18" stroke-width="2"/>
+</g>
+<rect width="116" height="44" x="4" y="4" rx="21" fill="none" stroke="url(#rim)"/><g transform="translate(45 15) scale(0.8750)" stroke="#f7fbff" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 7 12 2 3 7v10l9 5 9-5M16 9a5 5 0 1 0 0 6"/></g><text x="73" y="31" font-size="14" font-weight="600" fill="#f7fbff" >C</text></g>
+</svg>

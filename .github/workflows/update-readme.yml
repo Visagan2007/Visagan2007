@@ -1,0 +1,39 @@
+name: Update profile
+on:
+  schedule:
+    - cron: '23 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-${{ github.ref }}
+
+jobs:
+  refresh:
+    if: github.ref_type == 'branch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - name: Fetch GitHub snapshot
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/fetch.py
+      - uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
+        with:
+          github_user_name: Visagan2007
+          github_token: ${{ github.token }}
+          outputs: |
+            assets/snake-dark.svg?color_snake=#f7faff&color_dots=#232d39,#304e69,#507ba2,#78afe0,#9dd4ff
+            assets/snake-light.svg?color_snake=#121922&color_dots=#e5eef6,#cae4f9,#9dd4ff,#6fa8d7,#437bac
+      - name: Rebuild profile and publish changes
+        run: |
+          python3 scripts/build.py
+          git add README.md data/github.json assets
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh GitHub profile"
+          git push origin "HEAD:$GITHUB_REF"

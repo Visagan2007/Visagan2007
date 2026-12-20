@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="376" height="54" viewBox="0 0 376 54">
+<title>Rust, Dart, JavaScript</title>
+<defs>
+<linearGradient id="shine" x2="0" y2="1"><stop offset="0" stop-color="#f7fbff" stop-opacity="0.12"/><stop offset="0.48" stop-color="#f7fbff" stop-opacity="0.055"/><stop offset="1" stop-color="#f7fbff" stop-opacity="0.09"/></linearGradient>
+<linearGradient id="rim" x2="1" y2="0.35"><stop offset="0" stop-color="#f7fbff" stop-opacity="0.65"/><stop offset="0.4" stop-color="#101822" stop-opacity="0.15"/><stop offset="1" stop-color="#91ceff" stop-opacity="0.55"/></linearGradient>
+<linearGradient id="ice" x2="1" y2="0.35"><stop offset="0" stop-color="#255d8e" stop-opacity="1"/><stop offset="1" stop-color="#91ceff" stop-opacity="0.72"/></linearGradient>
+<filter id="blur" x="-150%" y="-150%" width="400%" height="400%"><feGaussianBlur stdDeviation="7.71"/></filter>
+<filter id="shadow" x="-20%" y="-30%" width="140%" height="160%"><feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#101822" flood-opacity=".14"/></filter>
+<linearGradient id="gleam" x2="1" y2="0"><stop offset="0" stop-color="#f7fbff" stop-opacity="0"/><stop offset="0.5" stop-color="#f7fbff" stop-opacity="0.82"/><stop offset="1" stop-color="#f7fbff" stop-opacity="0"/></linearGradient>
+</defs>
+<style>text{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif}
+</style>
+<g transform="translate(0 0)"><clipPath id="frame0"><rect width="116" height="44" x="4" y="4" rx="21"/></clipPath>
+<rect width="116" height="44" x="4" y="4" rx="21" fill="#f7fbff" filter="url(#shadow)"/>
+<g clip-path="url(#frame0)"><ellipse cx="116.6" cy="4" rx="31.0" ry="24.8" fill="#91ceff" opacity="0.4" filter="url(#blur)"/><path d="M-86 0h60l-24 60h-60Z" fill="url(#gleam)"/>
+<rect width="116" height="44" x="4" y="4" rx="21" fill="url(#shine)"/>
+<rect width="116" height="44" x="4" y="4" rx="21" fill="none" stroke="#101822" stroke-opacity=".18" stroke-width="2"/>
+</g>
+<rect width="116" height="44" x="4" y="4" rx="21" fill="none" stroke="url(#rim)"/><g transform="translate(34 15) scale(0.8750)" stroke="#101822" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-16 0 8 8 0 1 1 16 0M9 16V8h4a2 2 0 0 1 0 4H9m4 0 3 4"/><path transform="rotate(0.0 12 12)" d="M12 2v2"/><path transform="rotate(22.5 12 12)" d="M12 2v2"/><path transform="rotate(45.0 12 12)" d="M12 2v2"/><path transform="rotate(67.5 12 12)" d="M12 2v2"/><path transform="rotate(90.0 12 12)" d="M12 2v2"/><path transform="rotate(112.5 12 12)" d="M12 2v2"/><path transform="rotate(135.0 12 12)" d="M12 2v2"/><path transform="rotate(157.5 12 12)" d="M12 2v2"/><path transform="rotate(180.0 12 12)" d="M12 2v2"/><path transform="rotate(202.5 12 12)" d="M12 2v2"/><path transform="rotate(225.0 12 12)" d="M12 2v2"/><path transform="rotate(247.5 12 12)" d="M12 2v2"/><path transform="rotate(270.0 12 12)" d="M12 2v2"/><path transform="rotate(292.5 12 12)" d="M12 2v2"/><path transform="rotate(315.0 12 12)" d="M12 2v2"/><path transform="rotate(337.5 12 12)" d="M12 2v2"/></g><text x="62" y="31" font-size="14" font-weight="600" fill="#101822" >Rust</text></g><g transform="translate(126 0)"><clipPath id="frame1"><rect width="116" height="44" x="4" y="4" rx="21"/></clipPath>
+<rect width="116" height="44" x="4" y="4" rx="21" fill="#f7fbff" filter="url(#shadow)"/>
+<g clip-path="url(#frame1)"><ellipse cx="116.6" cy="4" rx="31.0" ry="24.8" fill="#91ceff" opacity="0.4" filter="url(#blur)"/><path d="M-86 0h60l-24 60h-60Z" fill="url(#gleam)"/>
+<rect width="116" height="44" x="4" y="4" rx="21" fill="url(#shine)"/>
+<rect width="116" height="44" x="4" y="4" rx="21" fill="none" stroke="#101822" stroke-opacity=".18" stroke-width="2"/>
+</g>
+<rect width="116" height="44" x="4" y="4" rx="21" fill="none" stroke="url(#rim)"/><g transform="translate(34 15) scale(0.8750)" stroke="#101822" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9l7-7h6l7 7v10l-3 3H9l-7-7ZM2 9h10l10 10M9 2v7l10 13M9 9v8l5 5"/></g><text x="62" y="31" font-size="14" font-weight="600" fill="#101822" >Dart</text></g><g transform="translate(252 0)"><clipPath id="frame2"><rect width="116" height="44" x="4" y="4" rx="21"/></clipPath>
+<rect width="116" height="44" x="4" y="4" rx="21" fill="#f7fbff" filter="url(#shadow)"/>
+<g clip-path="url(#frame2)"><ellipse cx="116.6" cy="4" rx="31.0" ry="24.8" fill="#91ceff" opacity="0.4" filter="url(#blur)"/><path d="M-86 0h60l-24 60h-60Z" fill="url(#gleam)"/>
+<rect width="116" height="44" x="4" y="4" rx="21" fill="url(#shine)"/>
+<rect width="116" height="44" x="4" y="4" rx="21" fill="none" stroke="#101822" stroke-opacity=".18" stroke-width="2"/>
+</g>
+<rect width="116" height="44" x="4" y="4" rx="21" fill="none" stroke="url(#rim)"/><g transform="translate(13 15) scale(0.8750)" stroke="#101822" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 2h20v20H2ZM10 10v6q0 4-4 1m12-6q-4-3-4 1c0 2 5 1 4 5q-2 2-5 0"/></g><text x="41" y="31" font-size="14" font-weight="600" fill="#101822" >JavaScript</text></g>
+</svg>

@@ -1,99 +1,155 @@
-<h1>
-  <img src="./assets/header.svg" width="100%" alt="Visagan G — web, mobile and low-level systems" />
-</h1>
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/still/hero-dark.svg">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/still/hero-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
+    <img src="./assets/hero-light.svg" width="756" alt="Visagan G — Web &amp; desktop developer">
+  </picture>
+</p>
+
+<h3 align="center">About</h3>
 
 <p align="center">
-  <a href="#selected-builds"><b>THE BUILDS</b></a> &nbsp; / &nbsp;
-  <a href="#the-toolkit"><b>THE TOOLKIT</b></a> &nbsp; / &nbsp;
-  <a href="#activity-pulse"><b>THE PULSE</b></a> &nbsp; / &nbsp;
-  <a href="#connect"><b>SAY HELLO ↗</b></a>
+  I’m Visagan, a student engineer building web, mobile and desktop apps.<br>
+  I’m rebuilding Prism Launcher in Rust for Windows, macOS and Linux.
 </p>
 
-I'm **Visagan G** — [**@Visagan2007**](https://github.com/Visagan2007), he/him.<br />
-I build across **web, mobile and low-level systems**.<br />
-My projects cover hackathon tools, AI analysis, mobile apps and cryptography.
-
-<img src="./assets/ticker.svg" width="100%" alt="Hackathon tooling / AI analysis / Mobile apps / Cryptography" />
-
-<a name="selected-builds"></a>
-<h2><img src="./assets/section-builds.svg" width="100%" alt="Selected builds" /></h2>
-
-<a href="https://github.com/Visagan2007/Coding-Club-Hack-Pack-Website">
-  <img src="./assets/project-hackpack.svg" width="100%" alt="Hack-Pack Website — explore the repository" />
-</a>
-
-Hackathon resources for the Coding Club. [**Explore Hack-Pack ↗**](https://github.com/Visagan2007/Coding-Club-Hack-Pack-Website)
-
-<a href="https://github.com/Visagan2007/Resume-Skill-Analyser">
-  <img src="./assets/project-resume.svg" width="100%" alt="Resume Skill Analyser — explore the repository" />
-</a>
-
-AI-powered resume analysis against job descriptions. [**Explore Resume Skill Analyser ↗**](https://github.com/Visagan2007/Resume-Skill-Analyser)
-
-<a href="https://github.com/Visagan2007/Sabari-s-Nest-App">
-  <img src="./assets/project-sabari.svg" width="100%" alt="Sabari's Nest App — explore the repository" />
-</a>
-
-A project on the mobile side of the stack. [**Explore Sabari's Nest ↗**](https://github.com/Visagan2007/Sabari-s-Nest-App)
-
-<a href="https://github.com/Visagan2007/Tour-Website">
-  <img src="./assets/project-tour.svg" width="100%" alt="Tour Website — explore the repository" />
-</a>
-
-A tour website project. [**Explore Tour Website ↗**](https://github.com/Visagan2007/Tour-Website)
-
-<a href="https://github.com/Visagan2007/File-Encryption-Decryption">
-  <img src="./assets/project-encryption.svg" width="100%" alt="File Encryption Decryption — explore the repository" />
-</a>
-
-An experiment with XOR file encryption in C. [**Explore File Encryption Decryption ↗**](https://github.com/Visagan2007/File-Encryption-Decryption)
-
-<p align="right">
-  <a href="https://github.com/Visagan2007?tab=repositories"><b>ALL REPOSITORIES ↗</b></a>
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/still/tagline-dark.svg">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/still/tagline-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/tagline-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/tagline-light.svg">
+    <img src="./assets/tagline-light.svg" width="324" alt="Student engineer · Frontend developer · I build web apps and tools">
+  </picture>
 </p>
 
-<a name="the-toolkit"></a>
-<h2><img src="./assets/section-stack.svg" width="100%" alt="The toolkit" /></h2>
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/still/stats-1-dark.svg">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/still/stats-1-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-1-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stats-1-light.svg">
+    <img src="./assets/stats-1-light.svg" width="376" alt="16 stars, 7 public repos">
+  </picture>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/still/stats-2-dark.svg">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/still/stats-2-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-2-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stats-2-light.svg">
+    <img src="./assets/stats-2-light.svg" width="376" alt="5 followers, 118 contributions · 1 yr">
+  </picture>
+</p>
 
-<img src="./assets/stack.svg" width="100%" alt="Languages: HTML, CSS, JavaScript, Dart and C. Frameworks and runtime: Flutter and Node.js. Tools: Git, GitHub, VS Code and Android Studio. Domains: web, mobile and cryptography." />
+<h3 align="center">Tech stack</h3>
 
-<details>
-<summary>The stack, in plain text</summary>
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/still/stack-1-dark.svg">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/still/stack-1-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-1-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-1-light.svg">
+    <img src="./assets/stack-1-light.svg" width="376" alt="Rust, Dart, JavaScript">
+  </picture>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/still/stack-2-dark.svg">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/still/stack-2-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-2-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-2-light.svg">
+    <img src="./assets/stack-2-light.svg" width="376" alt="HTML, CSS, C">
+  </picture>
+</p>
 
-<table>
-  <thead><tr><th scope="col">Layer</th><th scope="col">What I work with</th></tr></thead>
-  <tbody>
-    <tr><th scope="row">Languages</th><td>HTML · CSS · JavaScript · Dart · C</td></tr>
-    <tr><th scope="row">Frameworks &amp; runtime</th><td>Flutter · Node.js</td></tr>
-    <tr><th scope="row">Tools</th><td>Git · GitHub · VS Code · Android Studio</td></tr>
-    <tr><th scope="row">Domains</th><td>Web development · Mobile apps · Cryptography</td></tr>
-  </tbody>
-</table>
+<h3 align="center">Featured projects</h3>
 
-</details>
+<p align="center">
+  <a href="https://github.com/Visagan2007/PrismLauncher-Rust"><picture>
+    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/still/work-1-dark.svg">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/still/work-1-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/work-1-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/work-1-light.svg">
+    <img src="./assets/work-1-light.svg" width="376" alt="PrismLauncher Rust — A cross-platform Minecraft instance manager rebuilt in Rust. Rust · 13 stars">
+  </picture></a>
+  <a href="https://github.com/Visagan2007/Sabari-s-Nest-App"><picture>
+    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/still/work-2-dark.svg">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/still/work-2-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/work-2-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/work-2-light.svg">
+    <img src="./assets/work-2-light.svg" width="376" alt="Sabari’s Nest App — A Flutter app for managing hostel rooms, meals, rent and gate passes. Dart · 1 star">
+  </picture></a>
+</p>
 
-<a name="activity-pulse"></a>
-<h2><img src="./assets/section-pulse.svg" width="100%" alt="Activity pulse" /></h2>
+<p align="center">
+  <a href="https://github.com/Visagan2007/Resume-Skill-Analyser"><picture>
+    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/still/work-3-dark.svg">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/still/work-3-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/work-3-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/work-3-light.svg">
+    <img src="./assets/work-3-light.svg" width="376" alt="Resume Skill Analyser — Compares a résumé with a job description to find matching skills and gaps. JavaScript · 1 star">
+  </picture></a>
+  <a href="https://github.com/Visagan2007/Tour-Website"><picture>
+    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/still/work-4-dark.svg">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/still/work-4-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/work-4-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/work-4-light.svg">
+    <img src="./assets/work-4-light.svg" width="376" alt="Thendral Tours — A React travel site for exploring trips across India and sending enquiries. JavaScript · 0 stars">
+  </picture></a>
+</p>
 
-[**See my contributions ↗**](https://github.com/Visagan2007#overview) &nbsp; / &nbsp; [**Browse recent activity ↗**](https://github.com/Visagan2007?tab=overview)
+<p align="center">
+  <a href="https://github.com/Visagan2007/File-Encryption-Decryption"><picture>
+    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/still/work-5-dark.svg">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/still/work-5-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/work-5-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/work-5-light.svg">
+    <img src="./assets/work-5-light.svg" width="376" alt="File Encryption &amp; Decryption — A C exercise that reads and writes files using a single-character XOR key. C · 0 stars">
+  </picture></a>
+</p>
 
-<a name="connect"></a>
-<h2><img src="./assets/section-connect.svg" width="100%" alt="Let's connect" /></h2>
+<h3 align="center">Languages by code size</h3>
 
-**Have something to build?** [**Email me ↗**](mailto:vizg.2007@gmail.com) or [**find me on GitHub ↗**](https://github.com/Visagan2007).
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/still/languages-1-dark.svg">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/still/languages-1-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/languages-1-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/languages-1-light.svg">
+    <img src="./assets/languages-1-light.svg" width="376" alt="Rust 64.63%, Dart 29.72%, PLpgSQL 1.76%">
+  </picture>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/still/languages-2-dark.svg">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/still/languages-2-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/languages-2-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/languages-2-light.svg">
+    <img src="./assets/languages-2-light.svg" width="376" alt="JavaScript 1.62%, CSS 1.07%, PowerShell 0.28%">
+  </picture>
+</p>
 
-<table width="100%">
-  <thead><tr><th scope="col">Connect</th><th scope="col">Find me here</th></tr></thead>
-  <tbody>
-    <tr><th scope="row">Email</th><td><a href="mailto:vizg.2007@gmail.com">vizg.2007@gmail.com</a></td></tr>
-    <tr><th scope="row">Community</th><td><a href="https://github.com/HackPackClub">HackPack Club</a> · <a href="https://github.com/hackpack-gitstarted">hackpack-gitstarted</a></td></tr>
-    <tr><th scope="row">Home base</th><td>India · UTC +05:30</td></tr>
-    <tr><th scope="row">Focus</th><td>Web development · Mobile apps · Open source</td></tr>
-  </tbody>
-</table>
+<h3 align="center">A year of contributions</h3>
 
-<img src="./assets/ticker-2.svg" width="100%" alt="Stay curious / Keep building / Leave your mark" />
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/still/snake-dark.svg">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/still/snake-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/snake-light.svg">
+    <img src="./assets/snake-light.svg" width="756" alt="A snake traces my GitHub contributions over the last year">
+  </picture>
+</p>
 
-<a href="https://github.com/Visagan2007?tab=repositories">
-  <img src="./assets/footer.svg" width="100%" alt="Stay curious. Keep building. — browse all repositories" />
-</a>
+<h3 align="center">Contact</h3>
+
+<p align="center">
+  <a href="https://github.com/Visagan2007"><picture>
+    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/still/contact-github-dark.svg">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/still/contact-github-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contact-github-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/contact-github-light.svg">
+    <img src="./assets/contact-github-light.svg" width="156" alt="GitHub">
+  </picture></a>
+</p>
+
+<p align="center">
+  <sub>Visagan G · On GitHub since 2025</sub>
+</p>
