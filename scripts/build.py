@@ -340,6 +340,7 @@ def main():
     sections = [
         center(picture("hero", NAME + " — Web & desktop developer", 756)),
         heading("About"), center(about),
+        center('<a href="https://github.com/rustyardorg/rustyard/pulls?q=is%3Apr+is%3Amerged+author%3AVisagan2007"><img src="https://rustyard.store/crew/deckhand.svg" alt="Rustyard crew: Deckhand"></a>'),
         center(picture("tagline", "Student engineer · Frontend developer · I build web apps and tools", 324)),
         center(*(picture(f"stats-{i}", stats_alt(p)) for i, p in groups(stats, 2))),
         heading("Tech stack"),

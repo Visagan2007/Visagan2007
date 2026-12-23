@@ -16,6 +16,10 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/rustyardorg/rustyard/pulls?q=is%3Apr+is%3Amerged+author%3AVisagan2007"><img src="https://rustyard.store/crew/deckhand.svg" alt="Rustyard crew: Deckhand"></a>
+</p>
+
+<p align="center">
   <picture>
     <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/still/tagline-dark.svg">
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/still/tagline-light.svg">
