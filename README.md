@@ -35,14 +35,14 @@
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/still/stats-1-light.svg">
     <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-1-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/stats-1-light.svg">
-    <img src="./assets/stats-1-light.svg" width="376" alt="32 stars, 7 public repos">
+    <img src="./assets/stats-1-light.svg" width="376" alt="37 stars, 7 public repos">
   </picture>
   <picture>
     <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/still/stats-2-dark.svg">
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/still/stats-2-light.svg">
     <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-2-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/stats-2-light.svg">
-    <img src="./assets/stats-2-light.svg" width="376" alt="5 followers, 147 contributions · 1 yr">
+    <img src="./assets/stats-2-light.svg" width="376" alt="5 followers, 155 contributions · 1 yr">
   </picture>
 </p>
 
@@ -73,7 +73,7 @@
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/still/work-1-light.svg">
     <source media="(prefers-color-scheme: dark)" srcset="./assets/work-1-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/work-1-light.svg">
-    <img src="./assets/work-1-light.svg" width="376" alt="PrismLauncher Rust — A cross-platform Minecraft instance manager rebuilt in Rust. Rust · 29 stars">
+    <img src="./assets/work-1-light.svg" width="376" alt="PrismLauncher Rust — A cross-platform Minecraft instance manager rebuilt in Rust. Rust · 34 stars">
   </picture></a>
   <a href="https://github.com/Visagan2007/Sabari-s-Nest-App"><picture>
     <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/still/work-2-dark.svg">
@@ -119,14 +119,14 @@
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/still/languages-1-light.svg">
     <source media="(prefers-color-scheme: dark)" srcset="./assets/languages-1-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/languages-1-light.svg">
-    <img src="./assets/languages-1-light.svg" width="376" alt="Rust 62.95%, Dart 31.29%, PLpgSQL 1.78%">
+    <img src="./assets/languages-1-light.svg" width="376" alt="Rust 62.68%, Dart 31.47%, PLpgSQL 1.77%">
   </picture>
   <picture>
     <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/still/languages-2-dark.svg">
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/still/languages-2-light.svg">
     <source media="(prefers-color-scheme: dark)" srcset="./assets/languages-2-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/languages-2-light.svg">
-    <img src="./assets/languages-2-light.svg" width="376" alt="JavaScript 1.52%, CSS 1.00%, Python 0.33%">
+    <img src="./assets/languages-2-light.svg" width="376" alt="JavaScript 1.51%, CSS 0.99%, PowerShell 0.41%">
   </picture>
 </p>
 
