@@ -35,7 +35,7 @@
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/still/stats-1-light.svg">
     <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-1-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/stats-1-light.svg">
-    <img src="./assets/stats-1-light.svg" width="376" alt="39 stars, 7 public repos">
+    <img src="./assets/stats-1-light.svg" width="376" alt="43 stars, 7 public repos">
   </picture>
   <picture>
     <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/still/stats-2-dark.svg">
@@ -73,7 +73,7 @@
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/still/work-1-light.svg">
     <source media="(prefers-color-scheme: dark)" srcset="./assets/work-1-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/work-1-light.svg">
-    <img src="./assets/work-1-light.svg" width="376" alt="PrismLauncher Rust — A cross-platform Minecraft instance manager rebuilt in Rust. Rust · 36 stars">
+    <img src="./assets/work-1-light.svg" width="376" alt="PrismLauncher Rust — A cross-platform Minecraft instance manager rebuilt in Rust. Rust · 40 stars">
   </picture></a>
   <a href="https://github.com/Visagan2007/Sabari-s-Nest-App"><picture>
     <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/still/work-2-dark.svg">
